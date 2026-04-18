@@ -2,7 +2,7 @@
 # This file is used by YOLO training
 
 # Update 'path' to your actual dataset root directory
-path: ../Data  # Dataset root (relative to this yaml file)
+path: D:/college/VI-sem/DL/cadi_ai_detection/Data  # Dataset root (absolute)
 
 train: train/train/images
 val: val/val/images
