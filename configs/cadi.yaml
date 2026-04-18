@@ -1,0 +1,15 @@
+# CADI-AI Dataset YAML
+# This file is used by YOLO training
+
+# Update 'path' to your actual dataset root directory
+path: ../Data  # Dataset root (relative to this yaml file)
+
+train: train/train/images
+val: val/val/images
+test: test/test/images
+
+nc: 3
+names:
+  0: abiotic
+  1: insect
+  2: disease

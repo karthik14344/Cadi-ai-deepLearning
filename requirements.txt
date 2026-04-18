@@ -1,0 +1,20 @@
+# CADI-AI Project Requirements
+# Install with: pip install -r requirements.txt
+
+# Core
+torch>=2.1.0          # CUDA 12.x compatible
+torchvision>=0.16.0
+ultralytics>=8.1.0    # YOLOv8
+
+# Data / Visualization
+opencv-python>=4.8.0
+matplotlib>=3.7.0
+numpy>=1.24.0
+Pillow>=9.5.0
+pandas>=2.0.0
+PyYAML>=6.0
+seaborn>=0.12.0
+
+# Optional (faster dataset download)
+huggingface_hub
+kaggle
